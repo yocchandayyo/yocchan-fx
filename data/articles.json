@@ -1,5 +1,122 @@
 [
   {
+    "id": "2026-12-28-mt4-mt5-chigai",
+    "date": "2026-12-28",
+    "category": "technical",
+    "thumb": "line",
+    "title": "MT4とMT5の違いとは。国内FXで使える会社と、これから始める人がMT5を選ぶ理由",
+    "lead": "MT4とMT5は、名前は似ていても中身の互換性がない別のソフトです。2026年は国内でMT4をやめる会社が続きました。機能の違いと、12月28日の時点でどの会社がどちらを使えるのかを、公式ページで確かめてまとめます。",
+    "points": [
+      "MT4用のEA(自動売買プログラム)は、MT5ではそのまま動かない。動かしたいEAがどちら用かで、選ぶソフトはほぼ決まる",
+      "2026年はJFXが8月、OANDA証券が11月にMT4の提供を終えた。まだEAを持っていない人が今から覚えるなら、MT5の方が無難"
+    ],
+    "leadPara": "FXの自動売買やチャートの話を調べていると、MT4とMT5という名前が必ず出てきます。どちらもMetaQuotesという会社が作った取引ソフト、MetaTraderの略です。数字が大きい方が新しい。そこまでは想像がつくとして、困るのは、古い方を勧める記事も新しい方を勧める記事も検索に並んで出てくることです。書かれた時期が違うだけ、ということもよくあります。",
+    "sections": [
+      {
+        "h": "MT4とMT5の機能の違い",
+        "body": [
+          "MetaQuotesの比較表から、FXをする人に関係が深いところを抜き出します。",
+          "<ul><li>時間足の数: MT4は9種類、MT5は21種類</li><li>最初から入っているテクニカル指標: MT4は30種類、MT5は38種類</li><li>予約注文の種類: MT4は4種類、MT5は6種類</li><li>過去の値動きでEAを試す機能: MT5は複数の通貨ペアをまとめて検証でき、計算も並列で進む</li></ul>",
+          "増えた2種類の注文は、決めた価格に届いたら自動で指値を出すストップリミットです。時間足は、MT4にない2時間足や8時間足などが加わりました。",
+          "とはいえ、1時間足と日足に移動平均線を引いて手で注文するだけなら、差を感じる場面は少ないはずです。21種類の時間足を全部見る人には、私もまだ会ったことがありません。"
+        ]
+      },
+      {
+        "h": "MT4のEAとMT5の互換性",
+        "body": [
+          "乗り換えでつまずきやすいのがここです。FXTFは、MT4とMT5では実行環境が違うため、MT4向けのEAやインジケーターをそのままMT5に入れても使えないと案内しています。JFXも、MT4の設定やインジケーターはMT5へ移せないと書いていました。",
+          "EAを買ったり、無料で配られているものを試したりするときは、先に対応するソフトを見てください。MT4用と書かれたEAを手に入れてからMT5の口座を開いても、動きません。作者がMT5版も出しているかどうかは、EAごとに確かめるしかないです。",
+          "EAを動かすには、ソフトを入れたパソコンの電源がついていて、MT4やMT5が起動している必要もあります。夜中も止めたくない人は、24時間動く遠隔のWindowsを借りる方法があり、料金やメモリは<a href=\"/vps.html\">VPSの比較ページ</a>にまとめました。手で売買するだけなら要りません。"
+        ]
+      },
+      {
+        "h": "国内でMT4とMT5を使えるFX会社",
+        "body": [
+          "MetaQuotesは、MT4のライセンスをもう新しく売っておらず、今後の大きな機能追加はMT5だけに行うとしています。不具合や安全面の更新は2026年10月にも出ていて、MT4そのものが終わる日は、私が探した範囲では発表が見つかりませんでした。先に動いているのはFX会社の方です。以下は2026年12月28日に各社の公式ページで確認した内容です。",
+          "<ul><li>楽天証券: MT4。1,000通貨から、EAも使える</li><li>FXTF: FXはMT4。標準コースは1,000通貨から、EAも使える。MT5は9月に商品CFDと暗号資産CFDで始まり、FXは準備中と案内されている</li><li>OANDA証券: MT5。MT4は11月14日に終了。1,000通貨から。EAはスタンダードプランで動き、裁量プランでは動かない</li><li>外為ファイネスト: MT5。12月18日に新規の申し込みを再開した。MT4の新規受付は今後再開しない。1,000通貨から、EAも使える</li><li>フィリップ・キャピタル証券: MT5。EAも使える</li><li>JFX: MT4は8月19日に終了。MT5はチャートを見る専用で、注文は出せない</li></ul>",
+          "国内の全社を調べた一覧ではありません。同じMT5対応でも、JFXのように注文は別の画面から出す会社があるので、対応の文字だけで決めると口座を開いてから戸惑います。受付の状況もこの1か月で変わったばかりです。申し込む日に、公式のお知らせをもう一度見てください。"
+        ]
+      },
+      {
+        "h": "これから始める人の選び方",
+        "body": [
+          "動かしたいMT4用のEAがもう手元にあるなら、MT4を使える会社を選ぶことになります。そうでなければ、私はMT5から始める方をすすめます。MT4で操作を覚え、EAもそろえたころに提供終了のお知らせが届くと、その多くをやり直すことになるからです。",
+          "そもそも、FXにMT4やMT5は必須ではありません。各社が自前で用意しているアプリでも、チャートを見て逆指値を入れるところまでは足ります。最初の口座は取引単位やスプレッドで選び、EAを動かしたくなってからMT5の口座を足す。その順番でも遅くないと思います。",
+          "あわせて読む:<ul><li><a href=\"/post/2026-09-29-demo-trade-imi.html\">デモトレードは意味がある?向いている人と、本番に移るタイミングの決め方</a></li><li><a href=\"/post/2026-09-15-lot-kimekata-tsukaryo.html\">FXのロット(取引数量)の決め方。1,000通貨と1万通貨で必要な資金</a></li></ul>"
+        ]
+      }
+    ],
+    "memo": "MT4の記事を読むときは、本文より先に日付を見てください。2026年の夏より前に書かれた会社一覧には、もうMT4を使えない会社が残っていることがあります。この記事も、いずれそうなります。",
+    "tags": [
+      "MT4",
+      "MT5",
+      "自動売買",
+      "初心者"
+    ],
+    "sources": [
+      {
+        "title": "MetaTrader 5 and MetaTrader 4 comparison",
+        "publisher": "MetaQuotes",
+        "url": "https://www.metatrader5.com/en/brokers/comparison-mt5-mt4"
+      },
+      {
+        "title": "MetaTrader 4 for brokers",
+        "publisher": "MetaQuotes",
+        "url": "https://www.metatrader4.com/en/brokers"
+      },
+      {
+        "title": "MetaTrader 4 Release Notes",
+        "publisher": "MetaQuotes",
+        "url": "https://www.metatrader4.com/en/releasenotes"
+      },
+      {
+        "title": "楽天MT4の取引ルール",
+        "publisher": "楽天証券",
+        "url": "https://www.rakuten-sec.co.jp/web/fx/mt4/rule.html"
+      },
+      {
+        "title": "【FXTF MT5】サービス提供開始のお知らせ",
+        "publisher": "FXTF",
+        "url": "https://www-hp.fxtrade.co.jp/2026-09-01/"
+      },
+      {
+        "title": "EAの稼働条件(よくあるご質問)",
+        "publisher": "FXTF",
+        "url": "https://www.fxtrade.co.jp/q-ea-8/"
+      },
+      {
+        "title": "MT4で新規注文が入りません(MT4提供終了の案内)",
+        "publisher": "OANDA証券",
+        "url": "https://help.oanda.jp/oanda/faq/show/1028?site_domain=default"
+      },
+      {
+        "title": "東京サーバーの取引概要",
+        "publisher": "OANDA証券",
+        "url": "https://www.oanda.jp/fx/ty3/about"
+      },
+      {
+        "title": "新規口座開設の受付再開延期について",
+        "publisher": "外為ファイネスト",
+        "url": "https://www.gaitamefinest.com/news/lejjRe"
+      },
+      {
+        "title": "MT5口座開設申込受付再開のお知らせ",
+        "publisher": "外為ファイネスト",
+        "url": "https://www.gaitamefinest.com/news/nell5e"
+      },
+      {
+        "title": "フィリップMT5",
+        "publisher": "フィリップ・キャピタル証券",
+        "url": "https://www.phillip.co.jp/fx/point.php"
+      },
+      {
+        "title": "MT4からMT5への移行のご案内",
+        "publisher": "JFX",
+        "url": "https://faq.jfx.co.jp/faq/detail?site=FX557CTV&id=684&important_list=true"
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-shumatsu-mochikoshi-risk",
     "date": "2026-12-24",
     "category": "technical",
